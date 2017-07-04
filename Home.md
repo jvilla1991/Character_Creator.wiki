@@ -28,3 +28,5 @@ Timeline
 * 5/20
 * 5/27
 * 6/3
+
+Stretch: if level > 1, display error message: "We strongly encourage new comers to begin at level 1"
