@@ -19,7 +19,7 @@ Timeline
 * 4/8 - Initial meet up, started wireframes
 * 4/16 - Formal write up of scope, and more wireframes, and exploration of tech
 * * Assignment for next week:
-* * * Jeremy: angularjs
+* * * Jeremy: angularjs, home.js - fill in descriptions
 * * * Mohammed: organize project
 * 4/22 - Finish wireframes and get first screen working
 * 4/29
