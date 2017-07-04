@@ -30,3 +30,4 @@ Timeline
 * 6/3
 
 Stretch: if level > 1, display error message: "We strongly encourage new comers to begin at level 1"
+Render text on image of character template.
